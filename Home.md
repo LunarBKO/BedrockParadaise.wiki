@@ -6,7 +6,7 @@ Welcome to the Bedrock Paradaise diary!
 
 # How to Start?
 
-When starting out, Gardeners will receive some [apple tree seeds](https://github.com/LunarBKO/BedrockParadaise/wiki/Plants#apple-tree), [buttercup seeds](https://github.com/LunarBKO/BedrockParadaise/wiki/Plants#buttercup-flower) and a Garden Sign
+When starting out, Gardeners will receive some [Apple Tree seeds](https://github.com/LunarBKO/BedrockParadaise/wiki/Plants#apple-tree), [Buttercup seeds](https://github.com/LunarBKO/BedrockParadaise/wiki/Plants#buttercup-flower) and a [Garden Sign](https://github.com/LunarBKO/BedrockParadaise/wiki/Blocks#garden-sign).
 
 The Gardener will choose a suitable place to place his Garden Sign, this will allow the resident pinatas to have a place to call home and not go far from it.
 
